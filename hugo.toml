@@ -1,4 +1,7 @@
 baseURL = 'http://192.168.5.106/'
 locale = 'es-es'
-title = 'My New Hugo Project'
+title = 'Mi sitio web práctico'
 theme = 'ananke'
+publishDir = "."
+[params]
+description = "Ejercicio de publicación con Hugo y GitHub Pages"
