@@ -2,17 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>http://localhost:1313/posts/hola-mundo/</loc>
+    <loc>http://192.168.5.106/posts/hola-mundo/</loc>
     <lastmod>2026-11-03T15:00:49+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/</loc>
+    <loc>http://192.168.5.106/</loc>
     <lastmod>2026-11-03T15:00:49+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/posts/</loc>
+    <loc>http://192.168.5.106/posts/</loc>
     <lastmod>2026-11-03T15:00:49+00:00</lastmod>
   </url><url>
-    <loc>http://localhost:1313/categories/</loc>
+    <loc>http://192.168.5.106/categories/</loc>
   </url><url>
-    <loc>http://localhost:1313/tags/</loc>
+    <loc>http://192.168.5.106/tags/</loc>
   </url>
 </urlset>
